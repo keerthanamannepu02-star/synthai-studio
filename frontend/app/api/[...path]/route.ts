@@ -3,7 +3,7 @@ import { GoogleGenAI, Type } from "@google/genai";
 import fs from "fs";
 
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY || "" });
-const LLM_MODEL = "gemini-2.5-flash";
+const LLM_MODEL = "gemini-3.5-flash-lite";
 const EMBED_MODEL = "gemini-embedding-001";
 const STORE_PATH = "/tmp/synthai_chunks.json";
 
